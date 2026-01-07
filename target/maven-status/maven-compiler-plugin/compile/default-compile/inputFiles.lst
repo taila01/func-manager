@@ -1,0 +1,9 @@
+/home/taila/gerenciador-de-funcionarios/src/main/java/com/sistema/gerenciador/repository/DepartamentoRepository.java
+/home/taila/gerenciador-de-funcionarios/src/main/java/com/sistema/gerenciador/repository/FuncionarioRepository.java
+/home/taila/gerenciador-de-funcionarios/src/main/java/com/sistema/gerenciador/model/Departamentos.java
+/home/taila/gerenciador-de-funcionarios/src/main/java/com/sistema/gerenciador/controller/FuncionarioController.java
+/home/taila/gerenciador-de-funcionarios/src/main/java/com/sistema/gerenciador/model/Cargo.java
+/home/taila/gerenciador-de-funcionarios/src/main/java/com/sistema/gerenciador/model/Funcionario.java
+/home/taila/gerenciador-de-funcionarios/src/main/java/com/sistema/gerenciador/controller/GeralController.java
+/home/taila/gerenciador-de-funcionarios/src/main/java/com/sistema/gerenciador/gerenciamento/GerenciadorApplication.java
+/home/taila/gerenciador-de-funcionarios/src/main/java/com/sistema/gerenciador/repository/CargoRepository.java
