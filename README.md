@@ -1,17 +1,17 @@
-# 🚀 Sistema de Gerenciamento de Funcionários
+# Sistema de Gerenciamento de Funcionários
 
 Este é um sistema robusto para gestão de funcionários, cargos e departamentos, desenvolvido em **Java** utilizando o framework **Spring Boot** e seguindo o padrão de arquitetura **MVC (Model-View-Controller)**.
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 *   **Linguagem:** Java 17
 *   **Framework:** Spring Boot 3.x
-*   **Banco de Dados:** PostgreSQL (pgAdmin)
+*   **Banco de Dados:** MongoDB
 *   **Persistência:** Spring Data JPA / Hibernate
-*   **Gerenciador de Dependências:** Maven
+*   **Gerenciador de Dependências:** Grandle
 *   **Interface:** API REST (Pronto para integração com React/Angular)
 
-## 📂 Estrutura do Projeto (MVC)
+## Estrutura do Projeto (MVC)
 
 O projeto está organizado da seguinte forma:
 
@@ -20,7 +20,7 @@ O projeto está organizado da seguinte forma:
 *   `controller/`: Camada que recebe as requisições e gerencia o fluxo de dados.
 *   `view/`: (Opcional) Camada de interface ou endpoints da API.
 
-## 🚀 Como Executar o Projeto
+## Como Executar o Projeto
 
 ### 1. Configuração do Banco de Dados
 1.  Abra o **pgAdmin**.
