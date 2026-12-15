@@ -37,7 +37,7 @@ O projeto está organizado da seguinte forma:
     ```
 3.  Execute a classe `GerenciadorApplication.java`.
 
-## 📡 Endpoints da API
+## Endpoints da API
 
 | Método | Endpoint | Descrição |
 | :--- | :--- | :--- |
@@ -46,7 +46,7 @@ O projeto está organizado da seguinte forma:
 | `GET` | `/api/cargos` | Lista todos os cargos |
 | `GET` | `/api/departamentos` | Lista todos os departamentos |
 
-## 📝 Licença
+## Licença
 
 Este projeto foi desenvolvido para fins de estudo e organização de fluxos de RH. Sinta-se à vontade para contribuir!
 
